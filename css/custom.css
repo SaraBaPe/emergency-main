@@ -6,12 +6,12 @@
   --color-head-bg: #f8f270;
 
   /* Logotype */
-  --color-logotype-bg: #927f14;
+  --color-logotype-bg: #923d68;
   --color-text-logotype: #c1bfb8;
   --font-logotype-size: 1rem;
 
   /* Global menu */
-  --color-menu-bg: #927f14;
+  --color-menu-bg: #923d68;
   /* Links */
   --color-link-bg: #78766e;
   --color-link-hover: #f8f270; /* used */
@@ -23,12 +23,12 @@
   --font-sub1-size: 1rem;
   --font-h2-size: 1rem;
   --font-h3-size: 1rem;
-  --color-headline-bg: #927f14;
-  --color-headline-text-page: #923d68;
+  --color-headline-bg: #923d68;
+  --color-headline-text-page: black;
 
   /* Tekst */
   --color-text: #000;
-  --color-text-inverted: #cdccc4;
+  --color-text-inverted: #99958f;
 
   /*  Marginer */
   --margin-head-bottom: 5px;
@@ -37,8 +37,8 @@
   --border-radius: 5px;
 
   /* Cards */
-  --color-card-bg: #923d68;
-  --color-cta-card-bg: #923d68;
+  --color-card-bg: #927f14;
+  --color-cta-card-bg: #f8f270;
   /* news-cards */
   --color-news-bg: #dbdad4;
   --color-news-bg-inverted: #585a5e;
