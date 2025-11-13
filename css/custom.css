@@ -6,7 +6,7 @@
   --color-head-bg: #f8f270;
 
   /* Logotype */
-  --color-logotype-bg: #c5c2b1;
+  --color-logotype-bg: #927f14;
   --color-text-logotype: #c1bfb8;
   --font-logotype-size: 1rem;
 
@@ -14,7 +14,7 @@
   --color-menu-bg: #927f14;
   /* Links */
   --color-link-bg: #78766e;
-  --color-link-hover: #fff; /* used */
+  --color-link-hover: #f8f270; /* used */
   --color-link-active: #99958f; /* used */
   --border-radius-links: 1px;
 
@@ -23,7 +23,7 @@
   --font-sub1-size: 1rem;
   --font-h2-size: 1rem;
   --font-h3-size: 1rem;
-  --color-headline-bg: #4b4545;
+  --color-headline-bg: #927f14;
   --color-headline-text-page: #923d68;
 
   /* Tekst */
@@ -37,12 +37,12 @@
   --border-radius: 5px;
 
   /* Cards */
-  --color-card-bg: #8a8585;
-  --color-cta-card-bg: #d5d2d0;
+  --color-card-bg: #923d68;
+  --color-cta-card-bg: #923d68;
   /* news-cards */
   --color-news-bg: #dbdad4;
   --color-news-bg-inverted: #585a5e;
-  --color-cta-newscard-bg: #787473;
+  --color-cta-newscard-bg: #923d68;
   --color-cta-newscard-bg-inverted: #7b7d83;
 
   /* Fonts */
@@ -63,7 +63,7 @@
   --form-submit-size: 1rem;
 
   /* Infographics */
-  --color-info-bg: #676161;
-  --color-infobox-1-bg: #cfcec6;
-  --color-infobox-2-bg: #969995;
+  --color-info-bg: #923d68;
+  --color-infobox-1-bg: #c5c2b1;
+  --color-infobox-2-bg: #f8f270;
 }
