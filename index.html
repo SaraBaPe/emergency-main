@@ -1,119 +1,236 @@
 <!DOCTYPE html>
 <html lang="en">
-  <head>
-    <meta charset="UTF-8" />
-    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <link rel="stylesheet" href="css/reset.css" />
-    <link rel="stylesheet" href="css/custom.css" />
-    <link rel="stylesheet" href="css/fonts.css" />
-    <link rel="stylesheet" href="css/general.css" />
-    <link rel="stylesheet" href="css/layout.css" />
-    <link rel="stylesheet" href="css/burger.css" />
-    <link rel="stylesheet" href="css/cards.css" />
-    <link rel="icon" type="image/png" href="img/fav.png" />
-    <title>Emergency Site</title>
-  </head>
-  <body id="frontpage">
-    <header>
-      <nav>
-        <div id="logotype-wrapper" class="logo">
-          <a href="index.html"> LOGO-TYPE </a>
-        </div>
-        <ul class="menu">
-          <li><a class="menuItem" href="instruction.html">Nærkontakt </a></li>
-          <li><a class="menuItem" href="register.html">Indberet</a></li>
-        </ul>
-        <button class="burger">
-          <span class="line"></span>
-          <span class="line"></span>
-          <span class="line"></span>
-        </button>
-      </nav>
-    </header>
-    <section id="main-disclamer">
-      <div id="main-disclamer-content">
-        <img src="warning" alt="ICON" />
-        <div>
-          <h1>OVERSKRIFT</h1>
-          <p class="sub">Underrubrik</p>
-        </div>
-      </div>
-    </section>
-    <main>
-      <section id="daily">
-        <article class="daily_card">
-          <img src="" alt="teaser_img" />
-          <div class="daily_text">
-            <h2>Teaser</h2>
-            <p>
-              Lorem ipsum dolor sit amet consectetur adipisicing elit. Repellat
-              magnam ducimus ea, sed minima asperiores.
-            </p>
-            <a href="" class="cta_btn">Se mere</a>
-          </div>
-        </article>
-        <article class="daily_card">
-          <img src="" alt="teaser_img" />
-          <div class="daily_text">
-            <h2>Teaser</h2>
-            <p>
-              Lorem ipsum dolor sit amet consectetur adipisicing elit. Repellat
-              magnam ducimus ea, sed minima asperiores.
-            </p>
-            <a href="" class="cta_btn">Se mere</a>
-          </div>
-        </article>
-      </section>
-      <section id="breaking">
-        <article class="news_card">
-          <h3>Nyhed</h3>
-          <p>Lorem ipsum dolor sit, sed minima asperiores.</p>
-          <img src="" alt="news_img" />
-          <a class="cta_btn" href="">Læs mere</a>
-        </article>
-        <article class="news_card">
-          <h3>Nyhed</h3>
-          <p>Lorem ipsum dolor sit, sed minima asperiores.</p>
-          <img src="" alt="news_img" />
-          <a class="cta_btn" href="">Læs mere</a>
-        </article>
-        <article class="news_card">
-          <h3>Nyhed</h3>
-          <p>Lorem ipsum dolor sit, sed minima asperiores.</p>
-          <img src="" alt="news_img" />
-          <a class="cta_btn" href="">Læs mere</a>
-        </article>
-      </section>
-    </main>
 
-    <footer>
-      <nav class="some">
-        <ul>
-          <li><a href="">link</a></li>
-          <li><a href="">link</a></li>
-          <li><a href="">link</a></li>
-          <li><a href="">link</a></li>
-        </ul>
-      </nav>
-      <nav class="another">
-        <ul>
-          <li><a href="">link</a></li>
-          <li><a href="">link</a></li>
-          <li><a href="">link</a></li>
-          <li><a href="">link</a></li>
-        </ul>
-      </nav>
-      <nav class="yetanother">
-        <ul>
-          <li><a href="">link</a></li>
-          <li><a href="">link</a></li>
-          <li><a href="">link</a></li>
-          <li><a href="">link</a></li>
-        </ul>
-      </nav>
-    </footer>
-    <script src="js/burger.js"></script>
-    <!-- <script src="js/main.js"></script> -->
-  </body>
+<head>
+  <meta charset="UTF-8" />
+  <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="stylesheet" href="css/reset.css" />
+  <link rel="stylesheet" href="css/custom.css" />
+  <link rel="stylesheet" href="css/fonts.css" />
+  <link rel="stylesheet" href="css/general.css" />
+  <link rel="stylesheet" href="css/layout.css" />
+  <link rel="stylesheet" href="css/burger.css" />
+  <link rel="stylesheet" href="css/cards.css" />
+  <link rel="stylesheet" href="css/infographic.css">
+  <link rel="icon" type="image/png" href="img/fav.png" />
+  <title>Emergency Site</title>
+</head>
+
+<body id="frontpage">
+  <header>
+    <nav>
+      <div id="logotype-wrapper" class="logo">
+        <a href="index.html"> LOGO-TYPE </a>
+      </div>
+      <ul class="menu">
+        <li><a class="menuItem" href="instruction.html">Nærkontakt </a></li>
+        <li><a class="menuItem" href="register.html">Indberet</a></li>
+      </ul>
+      <button class="burger">
+        <span class="line"></span>
+        <span class="line"></span>
+        <span class="line"></span>
+      </button>
+    </nav>
+  </header>
+  <section id="main-disclamer">
+    <div id="main-disclamer-content">
+      <img src="warning" alt="ICON" />
+      <div>
+        <h1>OVERSKRIFT</h1>
+        <p class="sub">Underrubrik</p>
+      </div>
+    </div>
+  </section>
+  <main>
+    <section id="daily">
+      <article class="daily_card">
+        <img src="images/skole.jpg" alt="teaser_img" />
+        <div class="daily_text">
+          <h2>Dinosaurer angreb på skole i storkøbenhavn.</h2>
+          <p>
+            Lorem ipsum dolor sit amet consectetur adipisicing elit. Repellat
+            magnam ducimus ea, sed minima asperiores.
+          </p>
+          <details>
+            <summary>Læs mere om dinosauer angrebet:</summary>
+            <div>
+              <p>Klokken var lodt i ni om morgenen og en høj brølen kunne høres over hele byen</p>
+            </div>
+          </details>
+          <a href="instruction.html" class="cta_btn">Se mere</a>
+        </div>
+      </article>
+      <article class="daily_card">
+        <img src="images/loebeFigur.jpg" alt="teaser_img" />
+        <div class="daily_text">
+          <h2>BREAKING - Flere personer løber for livet. </h2>
+          <p>
+            Lorem ipsum dolor sit amet consectetur adipisicing elit. Repellat
+            magnam ducimus ea, sed minima asperiores.
+          </p>
+          <details>
+            <summary>Sofi var blev næsten fanget af en dino - læs mere:</summary>
+            <div>
+              <p>Klokken var lodt i ni om morgenen og en høj brølen kunne høres over hele byen</p>
+            </div>
+          </details>
+          <a href="register.html" class="cta_btn">Se mere</a>
+        </div>
+      </article>
+    </section>
+
+    <section id="breaking">
+      <article class="news_card">
+        <h3>Global Iskrise Afværget i Sidste Øjeblik</h3>
+        <p>Mystisk hvalros stod bag global hamstring; Professor Frys reddede verdens frosne forsyninger med
+          'Operation Smeltedigel'.</p>
+        <img src="images/hvalros.jpg" alt="news_img" />
+        <div popover id="popup1">
+          <h4>Global Iskrise Afværget i Sidste Øjeblik</h4>
+          <h5>Mystisk hvalros stod bag global hamstring; Professor Frys reddede verdens frosne forsyninger med
+            'Operation
+            Smeltedigel'.</h5>
+          <img src="images/hvalros.jpg" alt="news_img1" />
+          <p>Verden trak vejret lettet i går, da det blev bekræftet, at **den globale iskrise
+            i 2025** er slut. Krisen, der efterlod frysere over hele kloden tomme og sendte chokbølger gennem
+            sommerklædte
+            befolkninger, blev afsløret som værende resultatet af en massiv, utilsigtet hamstring.
+            Kilden? En deprimeret, men velmenende, hvalros.
+            ### **Den Chokerende Afsløring**
+            Krisen begyndte den 14. juli, da isproducenter og supermarkeder verden over rapporterede, at samtlige
+            islagre,
+            uanset type eller smag, var forsvundet sporløst. Eksperter kaldte det "Den Uforklarlige Tomhed."
+            Verdens Glaciologi Råd (VGR) kontaktede omgående **Professor Agnes Frys**, en anerkendt ekspert i frosne
+            desserter. Efter en intens efterforskning lykkedes det Professor Frys og hendes assistent, Klaus Kold,
+            at
+            spore de manglende forsyninger til et hemmeligt lager under en forskningsstation i Antarktis.
+            Her fandt de gerningsmanden: En enorm lilla hvalros ved navn **Wally Waffelhvalrossen**.
+            > Wally havde, ifølge Professor Frys, bygget en "super-fryse-tidsmaskine" i et forsøg på at skabe
+            verdens
+            største, komplette samling af is. "Han ville bare have *det hele*," forklarer Frys, "men da han endelig
+            fik
+            det, indså han, at kold lykke ikke kan nydes alene."
+            ### **'Operation Smeltedigel' Redder Dagen**
+            Da Wallys ustabile fryser truede med at smelte hele den indsamlede masse, blev en radikal plan sat i
+            værk:
+            **Operation Smeltedigel.**
+            Professor Frys og hendes team anvendte Wallys fryser til at nedkøle tusindvis af drone-leveringskasser
+            til
+            ekstreme temperaturer. Isen blev omhyggeligt omladet og sendt op i stratosfæren, hvor en præcist
+            beregnet
+            vindstrøm spredte kasserne over hele kloden.
+            I går eftermiddags begyndte **"Is-Regnen"**: Pakker med is begyndte at dale ned fra himlen, udstyret med
+            faldskærme og GPS-koordinater. Glædescener udspillede sig i parker og gader, da befolkningen
+            genforenedes med
+            deres frosne favoritter. </p>
+          <p> Konsekvenser og Fremtid
+            Som en del af sin "dom" er Wally Waffelhvalrossen blevet udnævnt til global Is-ambassadør og vil bruge
+            sin tid
+            på at minde verden om vigtigheden af at dele.
+            Professor Agnes Frys er blevet tildelt "Polarstjernen for Kølig Håndtering." Hun udtaler: "Denne krise
+            har
+            lært os, at is ikke bare er en dessert, det er et fælles gode. Lad os håbe, at vi nu kan vende tilbage
+            til
+            fredelig nydelse med en scoop til overs til vores hvalrosven."
+            Den 14. juli er nu uofficielt døbt "Is-Regns-Dagen" til minde om genoprettelsen af verdens kolde lykke
+          </p>
+
+          <button popovertarget="popup1">Luk</button>
+
+        </div>
+        <button popovertarget="popup1">Læs mere</button>
+      </article>
+
+      <article class="news_card">
+        <h3>Den Uventede Udfordring: Når Træningen Punkteres</h3>
+        <img src="images/fodbold.jpg" alt="news_img" />
+        <div popover id="popup2">
+          <h4>Den Uventede Udfordring: Når Træningen Punkteres</h4>
+          <img src="images/fodbold.jpg" alt="news_img2" />
+          <p>Hver fodboldtræning har sine uundgåelige øjeblikke, og et af de mest frustrerende for både trænere og
+            spillere er synet af en punkteret bold. Det, der skulle være en dynamisk pasningsøvelse eller en intens
+            afslutningstræning, bliver hurtigt afbrudt af den slappe, ødelagte bold, der ligger livløs på grønsværen.
+            En punkteret bold er mere end blot en irritation; den er et brud i rytmen, der kan sænke intensiteten og
+            aflede fokus fra selve spillet. Pludselig skal træneren lede efter en erstatning, hvilket spilder værdifuld
+            træningstid.</p>
+          <p> Hvordan man tackler "bold-krisen":
+            Forberedelse er Nøglen: Trænere bør altid have ekstra bolde parat, helst et par stykker, der er pumpet og
+            klar
+            til action. En hurtig udskiftning sikrer minimal afbrydelse.
+            Inspektion Før Start: Et hurtigt check af boldenes tilstand inden træning kan forebygge overraskelser.
+            Bolde,
+            der virker bløde eller har synlige skader, bør lægges til side.
+            Hvad nu med den punkterede? Afhængigt af skadens omfang kan bolden muligvis reddes med en lapning eller en
+            ny
+            ventil. Men hvis den er håbløs, er det vigtigt at hurtigt fjerne den fra banen for at undgå at træde på den
+            og
+            øge risikoen for skader.
+            Selvom en punkteret bold er et irriterende element i en ellers veltilrettelagt træning, kan en god
+            organisering og hurtig handling sikre, at spillet fortsætter med fuld fart og energi.</p>
+          <button popovertarget="popup2">Luk</button>
+        </div>
+        <button popovertarget="popup2">Læs mere</button>
+      </article>
+
+      <article class="news_card">
+        <h3>Mormor i Garnkrise: Fæstnet af Fåretråde!</h3>
+        <p>Den 82-årige strikkeentusiast, Gudrun Vinter, måtte have hjælp, da hendes hobby pludselig blev en fælde.</p>
+        <img src="images/mormorGarn.jpg" alt="news_img3" />
+        <div popover id="popup">
+          <h3>Mormor i Garnkrise: Fæstnet af Fåretråde!</h3>
+          <h4>Den 82-årige strikkeentusiast, Gudrun Vinter, måtte have hjælp, da hendes hobby pludselig blev en fælde.
+          </h4>
+          <img src="images/mormorGarn.jpg" alt="news_img3">
+          <p>Gudrun var i gang med et gigantisk alpaca-tæppe, da hun mistede balancen. Tæppets tunge vægt og de lange,
+            løse garnender viklede sig rundt om hendes ben, arm og favoritlænestol. Hun sad fast – effektivt fæstnet af
+            et net af økologisk uld.
+
+            Efter ti minutters forgæves kamp brugte hun fjernbetjeningen til at ringe til sin datter, der blev mødt af
+            synet af sin mor som en "hyggelig, ulden mumie".
+
+            Børnebørnene måtte træde til som redningshold. De klippede forsigtigt det kostbare garn over for at befri
+            deres mormor, der kom uskadt fra uheldet.
+
+            Gudruns konklusion efter sin uventede fangenskab: "Når tæppet bliver større end dig selv, er det tid til at
+            lægge det fra dig." Hun er nu kendt i strikkeklubben som 'The Great Escape Artist'.</p>
+          <button popovertarget="popup">Luk</button>
+        </div>
+        <button popovertarget="popup">Læs mere</button>
+      </article>
+    </section>
+  </main>
+
+  <footer>
+    <nav class="some">
+      <ul>
+        <li><a href="">link</a></li>
+        <li><a href="">link</a></li>
+        <li><a href="">link</a></li>
+        <li><a href="">link</a></li>
+      </ul>
+    </nav>
+    <nav class="another">
+      <ul>
+        <li><a href="">link</a></li>
+        <li><a href="">link</a></li>
+        <li><a href="">link</a></li>
+        <li><a href="">link</a></li>
+      </ul>
+    </nav>
+    <nav class="yetanother">
+      <ul>
+        <li><a href="">link</a></li>
+        <li><a href="">link</a></li>
+        <li><a href="">link</a></li>
+        <li><a href="">link</a></li>
+      </ul>
+    </nav>
+  </footer>
+  <script src="js/burger.js"></script>
+  <script src="js/dialog.js"></script>
+  <!-- <script src="js/main.js"></script> -->
+</body>
+
 </html>

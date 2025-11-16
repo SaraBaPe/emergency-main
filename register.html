@@ -1,81 +1,159 @@
 <!DOCTYPE html>
 <html lang="en">
-  <head>
-    <meta charset="UTF-8" />
-    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <link rel="stylesheet" href="css/reset.css" />
-    <link rel="stylesheet" href="css/custom.css" />
-    <link rel="stylesheet" href="css/fonts.css" />
-    <link rel="stylesheet" href="css/general.css" />
-    <link rel="stylesheet" href="css/layout.css" />
-    <link rel="stylesheet" href="css/burger.css" />
-    <link rel="stylesheet" href="css/cards.css" />
-    <link rel="stylesheet" href="css/form.css" />
-    <link rel="icon" type="image/png" href="img/fav.png" />
-    <title>Emergency Site</title>
-  </head>
-  <body id="register">
-    <header>
-      <nav>
-        <div id="logotype-wrapper" class="logo">
-          <a href="index.html"> LOGO-TYPE </a>
-        </div>
-        <ul class="menu">
-          <li><a class="menuItem" href="instruction.html">Nærkontakt </a></li>
-          <li><a class="menuItem" href="register.html">Indberet</a></li>
-        </ul>
-        <button class="burger">
-          <span class="line"></span>
-          <span class="line"></span>
-          <span class="line"></span>
-        </button>
-      </nav>
-    </header>
 
-    <main>
-      <h1>INDBERET</h1>
-      <section id="form-section">
-        <article id="form-info">
-          <h2>Overskrift</h2>
-          <p>Tekst</p>
-        </article>
-        <form id="webform"></form>
-      </section>
-      <section id="form-summary">
-        <h2>Summary</h2>
-        <article>
-          <p class="placeholder">Opsummering</p>
-        </article>
-      </section>
-    </main>
-    <footer>
-      <nav class="some">
-        <ul>
-          <li><a href="">link</a></li>
-          <li><a href="">link</a></li>
-          <li><a href="">link</a></li>
-          <li><a href="">link</a></li>
-        </ul>
-      </nav>
-      <nav class="another">
-        <ul>
-          <li><a href="">link</a></li>
-          <li><a href="">link</a></li>
-          <li><a href="">link</a></li>
-          <li><a href="">link</a></li>
-        </ul>
-      </nav>
-      <nav class="yetanother">
-        <ul>
-          <li><a href="">link</a></li>
-          <li><a href="">link</a></li>
-          <li><a href="">link</a></li>
-          <li><a href="">link</a></li>
-        </ul>
-      </nav>
-    </footer>
-    <script src="js/burger.js"></script>
-    <!-- <script src="js/main.js"></script> -->
-  </body>
+<head>
+  <meta charset="UTF-8" />
+  <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="stylesheet" href="css/reset.css" />
+  <link rel="stylesheet" href="css/custom.css" />
+  <link rel="stylesheet" href="css/fonts.css" />
+  <link rel="stylesheet" href="css/general.css" />
+  <link rel="stylesheet" href="css/layout.css" />
+  <link rel="stylesheet" href="css/burger.css" />
+  <link rel="stylesheet" href="css/cards.css" />
+  <link rel="stylesheet" href="css/form.css" />
+  <link rel="icon" type="image/png" href="img/fav.png" />
+  <title>Emergency Site</title>
+</head>
+
+<body id="register">
+  <header>
+    <nav>
+      <div id="logotype-wrapper" class="logo">
+        <a href="index.html"> LOGO-TYPE </a>
+      </div>
+      <ul class="menu">
+        <li><a class="menuItem" href="instruction.html">Nærkontakt </a></li>
+        <li><a class="menuItem" href="register.html">Indberet</a></li>
+      </ul>
+      <button class="burger">
+        <span class="line"></span>
+        <span class="line"></span>
+        <span class="line"></span>
+      </button>
+    </nav>
+  </header>
+
+  <main>
+    <h1>INDBERET</h1>
+    <section id="form-section">
+      <article id="form-info">
+        <div class="Indledelse">
+          <h2>Nedenfor bedes du indberet mulige oplysninger</h2>
+          <p>Dette bedes du gøre da vi mangler information om hvor vi eventuelt kan komme på sporet af dinosaurene.</p>
+          <p>Hvis vi finder dine oplysninger interesante og relevante for vores arbejde, kontakter vi dig på din E-mail
+            eller tlefonnummer.</p>
+        </div>
+      </article>
+      <form id="webform" method="get">
+        <fieldset>
+          <legend>Kontaktoplysninger:</legend>
+          <div class="form-group">
+            <label for="name">Fornavn:</label>
+            <input type="text" id="name" name="name" aria-describedby="name_error">
+            <p class="error-message" id="name_error"> Please enter a value</p>
+          </div>
+          <div class="form-group">
+            <label for="lastname">Efternavn:</label>
+            <input type="text" id="lastname" name="lastname">
+          </div>
+          <div class="form-group">
+            <label for="email">E-mail:</label>
+            <input type="email" name="email" id="email">
+          </div>
+          <div class="form-group">
+            <label for="phonenumber">Telefonnummer:</label>
+            <input type="tel" name="phonenumber" id="phonenumber">
+          </div>
+        </fieldset>
+
+
+
+        <fieldset>
+          <legend>Har du set en dinosauer?</legend>
+          <label for="mulighed1">Ja</label>
+          <input type="radio" id="mulighed1" name="harSetDino" value="Ja">
+          <label for="mulighed2">Nej</label>
+          <input type="radio" id="mulighed2" name="harSetDino" value="Nej">
+          <label for="dato">Hvilke dato observarede du dinosaurene:</label>
+          <input type="date" id="dato" name="dato" value="2025-11-01" min="2025-11-01" max="2030-11-01">
+        </fieldset>
+
+
+
+        <fieldset>
+          <legend>Giv lidt information om dine observationer:</legend>
+          <label for="omraade-select">Hvor så du dinosauren (i hvilket område)?</label>
+          <select name="omraade" id="omraade-select" required>
+            <option value="">--Her bedes du vælge et område--</option>
+            <option value="København K">København K</option>
+            <option value="København V">København V</option>
+            <option value="København N">København N</option>
+            <option value="København Ø">København Ø</option>
+            <option value="København NV">København NV</option>
+            <option value="Frederiksberg">Frederiksberg</option>
+            <option value="Vanløse">Vanløse</option>
+            <option value="Amager">Amager</option>
+          </select>
+        </fieldset>
+
+
+
+        <fieldset>
+          <legend>Beskriv hvordan dinosauren så ud?</legend>
+          <label for="text">Oplys gerne art, farve osv...</label>
+          <textarea name="text" id="text" rows="8" cols="35"
+            placeholder="Det var en langhals, den var grøn og havde dårlig ånde..."></textarea>
+        </fieldset>
+
+        <button id="submit_btn" type="submit">Indsend</button>
+      </form>
+
+
+
+
+
+
+
+    </section>
+    <section id="form-summary">
+      <h2>Summary</h2>
+      <h3>Opsumering:</h3>
+      <article class="summary_placeholder">
+        <p>Opsummering</p>
+      </article>
+    </section>
+  </main>
+  <footer>
+    <nav class="some">
+      <ul>
+        <li><a href="">link</a></li>
+        <li><a href="">link</a></li>
+        <li><a href="">link</a></li>
+        <li><a href="">link</a></li>
+      </ul>
+    </nav>
+    <nav class="another">
+      <ul>
+        <li><a href="">link</a></li>
+        <li><a href="">link</a></li>
+        <li><a href="">link</a></li>
+        <li><a href="">link</a></li>
+      </ul>
+    </nav>
+    <nav class="yetanother">
+      <ul>
+        <li><a href="">link</a></li>
+        <li><a href="">link</a></li>
+        <li><a href="">link</a></li>
+        <li><a href="">link</a></li>
+      </ul>
+    </nav>
+  </footer>
+  <script src="js/burger.js"></script>
+  <script src="js/form.js"></script>
+  <!-- <script src="js/main.js"></script> -->
+</body>
+
 </html>
