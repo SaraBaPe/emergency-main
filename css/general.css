@@ -152,7 +152,7 @@ input[type="text"] {
   color: black;
   border-radius: 10px;
 }
-input[type="phonenumber"] {
+input[type="tel"] {
   border: 1.5px solid black;
   background-color: #c78686;
   color: black;
@@ -174,7 +174,7 @@ select {
   background-color: #c78686;
 }
 textarea {
-  width: auto0;
+  width: auto;
   height: 150px;
   padding: 12px 20px;
   box-sizing: border-box;
@@ -198,7 +198,6 @@ fieldset {
   border-color: black;
   border-radius: 10px;
   margin-bottom: 25px;
-  box-sizing: 5px 5px;
 }
 
 button {
@@ -218,17 +217,16 @@ input:hover {
 .error-message {
   display: none;
 }
-.form-group:has(:required) {
-  label::after {
-    content: "*";
-    color: red;
-  }
+.form-group:has(:required) label::after {
+  content: "*";
+  color: red;
 }
-.form-group: has (: user-invalid);
-input {
+
+.form-group:has(:user-invalid) input {
   outline: 3px solid #f005;
   border-color: darkred;
 }
+
 /* Vis fejlmeddelelsen, hvis feltet er ugyldigt */
 .error-message {
   display: block;
