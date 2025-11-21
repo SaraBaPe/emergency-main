@@ -27,10 +27,10 @@ function clickHeadRomerLys() {
   document.querySelector("#requirement").addEventListener("animationend", cleanup);
   document.querySelector("#efficiency").addEventListener("animationend", cleanup);
 
-  document.querySelector(".info-text > h2").textContent = "Dinosaurerne Kommer";
-  document.querySelector(".info-text > article > p").textContent = "Distrahere dinosaureren med romerlys og flygt dernæste til et gemmested";
-  document.querySelector("#efficiency").innerHTML = `<h3>Sara</h3> <p>blabla</p>`;
-  document.querySelector("#requirement").innerHTML = `<h3>hej</h3> <p>10hi</p>`;
+  document.querySelector(".info-text > h2").textContent = "Romerlys:";
+  document.querySelector(".info-text > article > p").textContent = "Distrahere dinosaureren med romerlys og flygt dernæste til et gemmested ( Dinosaueren bliver nemt distraheret, måske bange, af de mange farver og lys.)";
+  document.querySelector("#efficiency").innerHTML = `<h3>Fordel:</h3> <p>Dinosaueren har aldrig set romerlys/farvet lys før, så den vil blive betaget og jagte det. PS huske derfor at få den antandt i godtid og kast det så langt væk som muligt. </p>`;
+  document.querySelector("#requirement").innerHTML = `<h3>Ulempe:</h3> <p>Det tændes for sent, eller du får ikke kastet det langt nok væk, så dinosauren vil blive ved med at jage dig...</p>`;
 }
 
 console.log(ven);
@@ -48,6 +48,7 @@ function mouseOutHeadVen() {
   ven.style.fill = "green";
 }
 ven.addEventListener("click", clickHeadVen);
+
 function clickHeadVen() {
   console.log("clickHead");
   document.querySelector("#efficiency").classList.remove("hide");
@@ -58,10 +59,10 @@ function clickHeadVen() {
   document.querySelector("#requirement").addEventListener("animationend", cleanup);
   document.querySelector("#efficiency").addEventListener("animationend", cleanup);
 
-  document.querySelector(".info-text > h2").textContent = "En medstuderende fra dit Multimediehold";
-  document.querySelector(".info-text > article > p").textContent = "Distrahere dinosaureren med romerlys og flygt dernæste til et gemmested";
-  document.querySelector("#efficiency").innerHTML = `<h3>Sara</h3> <p>blabla</p>`;
-  document.querySelector("#requirement").innerHTML = `<h3>hej</h3> <p>10hi</p>`;
+  document.querySelector(".info-text > h2").textContent = "En medstuderende fra dit Multimediehold:";
+  document.querySelector(".info-text > article > p").textContent = "Distrahere dinosaureren med en fra dit multimediehold, så du selv kan komme hurtigt væk.";
+  document.querySelector("#efficiency").innerHTML = `<h3>Fordel:</h3> <p>Du har selv tid til at komme væk og finde et sted at gemme dig. </p>`;
+  document.querySelector("#requirement").innerHTML = `<h3>Ulempe:</h3> <p>Du bliver upopulær hvis den når at få hapset din medstuderende.</p>`;
 }
 
 console.log(document.querySelector("#HotspotSteak"));
@@ -91,10 +92,10 @@ function clickHeadSteak() {
   document.querySelector("#requirement").addEventListener("animationend", cleanup);
   document.querySelector("#efficiency").addEventListener("animationend", cleanup);
 
-  document.querySelector(".info-text > h2").textContent = "En medstuderende fra dit Multimediehold";
-  document.querySelector(".info-text > article > p").textContent = "Distrahere dinosaureren med romerlys og flygt dernæste til et gemmested";
-  document.querySelector("#efficiency").innerHTML = `<h3>Sara</h3> <p>blabla</p>`;
-  document.querySelector("#requirement").innerHTML = `<h3>hej</h3> <p>10hi</p>`;
+  document.querySelector(".info-text > h2").textContent = "En medium rare steak:";
+  document.querySelector(".info-text > article > p").textContent = "Distrahere dinosaureren med en meduim rare steak, så den ikke længere har færden af dig men en lækker saftig steak.";
+  document.querySelector("#efficiency").innerHTML = `<h3>Fordel:</h3> <p>Dinosaueren bliver fristet af steaken og glemmer alt om duften af dig.</p>`;
+  document.querySelector("#requirement").innerHTML = `<h3>Ulempe:</h3> <p>Duften af kød hænger fast i dit tøj og på dine hænder, så dinosaueren vil bare blive ved med at jagte dig...</p>`;
 
   document.querySelector(".hide").classList.remove("hide").add("fadeIn");
 }

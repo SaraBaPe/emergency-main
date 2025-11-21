@@ -1,5 +1,6 @@
 /******** Dialog 1 ********/
 
+const infoBox = document.querySelector(".info-text");
 const btn_open = document.querySelector("#cta_open1");
 const btn_close = document.querySelector("#close_btn1");
 

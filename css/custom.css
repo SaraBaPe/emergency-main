@@ -1,34 +1,54 @@
 :root {
+  .jolly-lodger-regular {
+    font-family: "Jolly Lodger", system-ui;
+    font-weight: 400;
+    font-style: normal;
+  }
+
+  .instrument-sans-font {
+    font-family: "Instrument Sans", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 400;
+    font-style: normal;
+    font-variation-settings: "wdth" 100;
+  }
+
   /* Colours */
-  --color-bg: #c597ae; /* page background /*
+  --color-bg: light-dark(#f8bedb, #2b2528); /* page background /*
 
   /* Header */
-  --color-head-bg: #f8f270;
+  --color-head-bg: light-dark(#923d68, #59022e);
+  font-family: "Jolly Lodger", system-ui;
 
   /* Logotype */
-  --color-logotype-bg: #923d68;
-  --color-text-logotype: #c1bfb8;
+  --color-logotype-bg: light-dark(#923d68, #59022e);
+  --color-text-logotype: light-dark(#ebeae4, #c5c2b1);
   --font-logotype-size: 1rem;
+  font-family: "Jolly Lodger", system-ui;
 
   /* Global menu */
-  --color-menu-bg: #923d68;
+  --color-menu-bg: light-dark(#923d68, #59022e);
+  font-family: "Jolly Lodger", system-ui;
   /* Links */
-  --color-link-bg: #78766e;
-  --color-link-hover: #f8f270; /* used */
-  --color-link-active: #99958f; /* used */
-  --border-radius-links: 1px;
+  --color-link-bg: light-dark(#b21966, #c5c2b1);
+  --color-link-hover: light-dark(#927f14, #c7b01c); /* used */
+  --color-link-active: light-dark(#ebeae4, #c5c2b1); /* used */
+  --border-radius-links: 0.5rem;
+  font-family: "Jolly Lodger", system-ui;
 
   /* Headlines og rubrik */
-  --font-h1-size: 1rem;
+  --font-h1-size: 2.5rem;
   --font-sub1-size: 1rem;
   --font-h2-size: 1rem;
   --font-h3-size: 1rem;
-  --color-headline-bg: #923d68;
-  --color-headline-text-page: black;
+  --color-headline-bg: light-dark(#923d68, #59022e);
+  --color-headline-text-page: light-dark(black, #f8f270);
+  font-family: "Jolly Lodger", system-ui;
 
   /* Tekst */
-  --color-text: #000;
-  --color-text-inverted: #99958f;
+  --color-text: light-dark(#000, #000);
+  --color-text-inverted: light-dark(#ebeae4, #c5c2b1);
+  font-family: "Jolly Lodger", system-ui;
 
   /*  Marginer */
   --margin-head-bottom: 5px;
@@ -37,16 +57,17 @@
   --border-radius: 5px;
 
   /* Cards */
-  --color-card-bg: #927f14;
-  --color-cta-card-bg: #f8f270;
+  --color-card-bg: light-dark(#927f14, #62615d);
+  --color-cta-card-bg: light-dark(#927f14, #62615d);
   /* news-cards */
-  --color-news-bg: #dbdad4;
-  --color-news-bg-inverted: #585a5e;
-  --color-cta-newscard-bg: #923d68;
-  --color-cta-newscard-bg-inverted: #7b7d83;
+  --color-news-bg: light-dark(#923d68, #f8f270);
+  --color-news-bg-inverted: light-dark(#927f14, #c7b01c);
+  --color-cta-newscard-bg: light-dark(#923d68, #c7b01c);
+  --color-cta-newscard-bg-inverted: light-dark(#923d68, #c7b01c);
 
   /* Fonts */
   --font-family-sans: ui-sans-serif;
+  font-family: "Jolly Lodger", system-ui;
   /* --font-weight-light: 300;
   --font-weight-regular: 400;
   --font-weight-medium: 500;
@@ -54,8 +75,8 @@
 
   /* Text sizes */
   --logotype-size: 1rem;
-  --headline1-size: 2rem;
-  --headline2-size: 1rem;
+  --headline1-size: 3rem;
+  --headline2-size: 1.5rem;
   --headline3-size: 1rem;
   --bodytext-size: 1rem;
   --cta-text-size: 1rem;
@@ -63,7 +84,10 @@
   --form-submit-size: 1rem;
 
   /* Infographics */
-  --color-info-bg: #923d68;
-  --color-infobox-1-bg: #c5c2b1;
+  --color-info-bg: light-dark(#923d68, #62615d);
+  --color-infobox-1-bg: #927f14;
   --color-infobox-2-bg: #f8f270;
+}
+html.dark {
+  color-scheme: dark;
 }
